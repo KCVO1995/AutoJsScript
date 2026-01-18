@@ -1,0 +1,38 @@
+# AutoJs6 项目忽略文件
+
+# 日志文件
+*.log
+logs/
+
+# 截图和临时图片
+screenshots/
+*.png
+*.jpg
+!docs/*.png
+
+# 配置文件（包含敏感信息）
+config/local.js
+config/*.local.js
+
+# 编辑器配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 构建输出
+build/
+dist/
+*.apk
+
+# 依赖（如果使用 npm）
+node_modules/
+
+# 备份文件
+*.bak
+*.backup

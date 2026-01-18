@@ -1,0 +1,13 @@
+{
+  "name": "AutoJsScripte",
+  "main": "src/main.js",
+  "ignore": [
+    "build"
+  ],
+  "launchConfig": {
+    "hideLogs": false
+  },
+  "packageName": "com.example.autojsscripte",
+  "versionCode": 1,
+  "versionName": "1.0.0"
+}
